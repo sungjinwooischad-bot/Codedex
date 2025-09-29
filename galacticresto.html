@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<head>
+ 
+  <title>The Galactic Grill</title>
+      <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fafafa;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    header img {
+      max-width: 100px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    article {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      margin: 15px 0;
+      background: #fff;
+    }
+    article img {
+      width: 150px;
+      border-radius: 8px;
+    }
+    form label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    form input, form textarea {
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img id="header-img" src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Restaurant Logo">
+    <h1>The Galactic Grill</h1>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#order-form">Order Form</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Menu Section -->
+    <section id="menu">
+      <h2>Menu</h2>
+
+      <article>
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="Burger">
+        <h3>Cosmic Cheeseburger</h3>
+        <p>A juicy beef patty with cheddar cheese, lettuce, and special space sauce. <i>$5.99</i></p>
+      </article>
+      </br><hr style="width: 95%;"/><br/>
+      <article>
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046786.png" alt="Pizza">
+        <h3>Martian Margherita Pizza</h3>
+        <p>Classic pizza topped with fresh mozzarella, tomatoes, and basil from Mars gardens. <i>$12.99</i></p>
+      </article>
+        </br><hr style="width: 95%;"/><br/>
+      <article>
+        <img src="https://cdn-icons-png.flaticon.com/512/3174/3174880.png" alt="Milkshake">
+        <h3>Galaxy Shake</h3>
+        <p>A creamy milkshake swirled with cosmic sprinkles and stardust chocolate. <i>$5.49</i></p>
+      </article>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order-form">
+      <h2>Place Your Order</h2>
+      <form>
+        <!-- Menu item inputs -->
+        <label for="burger-qty">Cosmic Cheeseburger (Qty):</label>
+        <input type="number" id="burger-qty" name="burger-qty" min="0" value="0">
+
+        <label for="pizza-qty">Martian Margherita Pizza (Qty):</label>
+        <input type="number" id="pizza-qty" name="pizza-qty" min="0" value="0">
+
+        <label for="shake-qty">Galaxy Shake (Qty):</label>
+        <input type="number" id="shake-qty" name="shake-qty" min="0" value="0">
+
+        <!-- Add-ons -->
+        <h3>Add-ons</h3>
+        <label><input type="checkbox" name="addon" value="fries"> Extra Fries (+$2.50)</label>
+        <label><input type="checkbox" name="addon" value="salad"> Side Salad (+$3.00)</label>
+        <label><input type="checkbox" name="addon" value="cheese"> Extra Cheese (+$1.00)</label>
+
+        <!-- Sides (radio buttons) -->
+        <h3>Choose a Side</h3>
+        <label><input type="radio" name="side" value="fries" required> Fries</label>
+        <label><input type="radio" name="side" value="salad"> Salad</label>
+        <label><input type="radio" name="side" value="none"> None</label>
+
+        <!-- Special Requests -->
+        <label for="special-requests">Special Requests:</label>
+        <textarea id="special-requests" name="special-requests" rows="4" cols="50" placeholder="Write any customization here..."></textarea>
+
+        <!-- Submit -->
+        <input type="submit" value="Go To Checkout">
+      </form>
+    </section>
+  </main>
+
+ 
+  <footer>
+    <p>Made with love by @L1terallyGuts</p>
+  </footer>
+
+</body>
+</html>
